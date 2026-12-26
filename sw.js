@@ -1,4 +1,4 @@
-const CACHE_NAME = "recip-e-v8";
+const CACHE_NAME = "recip-e-v9";
 
 const FILES_TO_CACHE = [
   "./",
